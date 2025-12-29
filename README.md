@@ -15,7 +15,11 @@ python game.py
 - You can play multiple rounds.
 
 ## Example
-Play your move (Rock, Paper, Scissors): Rock
-Player 1 picked Scissors
-Rock beats Scissors. You win!
-Do you want to play again? (Yes/No): Yes
+* Play your move (Rock, Paper, Scissors): Rock
+* Player 1 picked Scissors
+* Rock beats Scissors. You win!
+* Do you want to play again? (Yes/No): Yes
+
+## Tech Stack:
+1. Python
+2. Random Module
